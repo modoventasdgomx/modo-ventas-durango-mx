@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #111;
+}
+
+.logo img {
+    width: 120px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.card {
+    background: #1a1a1a;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card span {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+.contact-buttons img {
+    width: 60px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.contact-buttons img:hover {
+    transform: scale(1.2);
+}
